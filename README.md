@@ -31,7 +31,7 @@ I'm a data analytics and automation enthusiast with hands-on experience in Pytho
 **Intern, Group Risk Management — CapitaLand Investment** *(Sep 2024 – Jan 2025)*
 > Power BI dashboards · Python automation · Data validation · Risk reporting
 
-**Python Project Leader — Singapore Institute of Technology** *(Aug – Sep 2025)*
+**Python Project Leader — Singapore Institute of Technology** *(April – Sep 2025)*
 > Automated risk detection tool · Threshold alerting · Dashboard development
 
 ---
